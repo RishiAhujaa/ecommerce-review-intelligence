@@ -25,7 +25,7 @@ from config import CATEGORIES, REPORTS_DIR
 
 log = logging.getLogger(__name__)
 
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 
 # ── Context builders ──────────────────────────────────────────────────────────
